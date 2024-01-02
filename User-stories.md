@@ -78,4 +78,4 @@ As a registered user, I want to be able to log in to the website via a log-in fo
 * When I'm on the `/boards/:boardId` page:
     * I can click `+ create new list` button which will place a new list down which I can name.
     * If I click away without creating a name for the list, the list is not created and disappears from the board.
-    * After adding the list, it appears in the board
+    * After adding the list, it appears in the board.
