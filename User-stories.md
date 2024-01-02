@@ -31,19 +31,51 @@ As a registered user, I want to be able to log in to the website via a log-in fo
 * While on any page of the site:
    * I can log out of my account and be redirected to a long/signup page.
 
-Get boards
+**Get boards**
 * As a logged in user, I want to be able to view any boards which I have access to in my home page.
 * When I'm on the `/home` page:
-    * I can click on any board to view that board's page with lists and cards
+    * I can click on any board to view that board's page with lists and cards.
 
-Put boards
+**Put boards**
 * As a logged in user, I want to be able to edit any boards which I own in my home page.
 * When I'm on the `/home` page:
-    * I can click on an edit button next to any board I own which will open an edit board popup
-        * Within this popup, I can edit a board's name, description or theme
+    * I can click on an edit button next to any board I own which will open an edit board popup.
+        * Within this popup, I can edit a board's name, description or theme.
 
-Create boards
+**Delete boards**
 * As a logged in user, I want to be able to delete any boards which I own in my home page.
 * When I'm on the `/home` page:
-    * I can click on an delete button next to any board I own which will open a confirm delete board popup
-        * Within this popup, I can choose to confirm board deletion or cancel board deletion so I am unlikely to accidentally delete a board
+    * I can click on an delete button next to any board I own which will open a confirm delete board popup.
+        * Within this popup, I can choose to confirm board deletion or cancel board deletion so I am unlikely to accidentally delete a board.
+
+**Post boards**
+* As a logged in user, I want to be able to create boards from my home page.
+* When I'm on the `/home` page:
+    * I can click on an `+ create new board` button which will open a create board popup.
+        * Within this popup, I can choose the new board's name, description and theme.
+        * Upon creation, the new board will appear in my list of boards that I have access to
+
+**Get Lists**
+* As a logged in user, on the board page, I want to be able to view all lists associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can view all lists (with names) associated with the board, in order (from left to right).
+
+**Put Lists**
+* As a logged in user, on the board page, I want to be able to edit all lists associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can click on the list's name to be able to edit the list name.
+    * I can drag around lists to change their order in the board.
+
+**Delete Lists**
+* As a logged in user, on the board page, I want to be able to delete any lists associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can click on the `...` next to the list's name open a list popup:
+    * I can click a button on this popup to delete a list.
+    * After deletion, the list no longer appears on the board page.
+
+**Post Lists**
+* As a logged in user, on the board page, I want to be able to create a lists associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can click `+ create new list` button which will place a new list down which I can name.
+    * If I click away without creating a name for the list, the list is not created and disappears from the board.
+    * After adding the list, it appears in the board
