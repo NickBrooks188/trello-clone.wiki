@@ -1,1 +1,1 @@
-![Untitled (2)](https://github.com/NickBrooks188/trello-clone/assets/140004000/2df55cb7-82c6-4e75-a582-f30a5602bc72)
+![Untitled (2)](https://github.com/NickBrooks188/trello-clone/assets/140004000/edc3e48d-bb8c-4264-918f-39c2821e5726)
