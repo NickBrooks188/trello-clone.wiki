@@ -79,3 +79,28 @@ As a registered user, I want to be able to log in to the website via a log-in fo
     * I can click `+ create new list` button which will place a new list down which I can name.
     * If I click away without creating a name for the list, the list is not created and disappears from the board.
     * After adding the list, it appears in the board.
+
+**Get Cards**
+* As a logged in user, on the board page, I want to be able to view all cards associated with all lists.
+* When I'm on the `/boards/:boardId` page:
+    * I can view all cards (with names, images, labels and an icon indicating the presence of a description) in order from top to bottom on a list.
+    * I can click on a card to open a popup with more details for the card, including the description and assignments.
+
+**Put Cards**
+* As a logged in user, on the board page, I want to be able to edit all cards associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can click on the card to open a popup from which I can edit the card's various attributes.
+    * I can drag around cards to change their order in the list or move them between lists.
+
+**Delete Cards**
+* As a logged in user, on the board page, I want to be able to delete any cards associated with that board.
+* When I'm on the `/boards/:boardId` page:
+    * I can click on the card to open a popup from which I can see a "delete card" button.
+    * After deletion, the card no longer appears in the board.
+
+**Post Cards**
+* As a logged in user, on the board page, I want to be able to create a card associated with an existing list.
+* When I'm on the `/boards/:boardId` page:
+    * I can click `+ create new card` button which appears at the bottom of each list.
+    * If I click away without creating a name for the card, the card is not created.
+    * After adding the card, it appears in the list with the given name and no additional attributes.
