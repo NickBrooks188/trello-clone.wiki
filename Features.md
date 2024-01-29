@@ -22,7 +22,7 @@ Cards
 
 
 
-**BONUS**
+**Future**
 
 Templates
 * GET
@@ -34,10 +34,4 @@ Comments (for cards)
 * GET
 * POST
 * PUT
-* DELETE
-
-
-Location (for cards)
-* GET
-* POST
 * DELETE
